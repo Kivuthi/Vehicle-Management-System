@@ -7,6 +7,7 @@ using namespace std;
 // Global variable
 string companyName = "AutoTech Industries";
 
+//Task one
 // Base Class
 class Vehicle {
 protected:
@@ -15,6 +16,8 @@ protected:
 public:
     static int count; // static variable
 
+
+//constructor
     Vehicle(string b, string m) {
         brand = b;
         model = m;
@@ -40,6 +43,7 @@ public:
 
 int Vehicle::count = 0;
 
+//Task 2
 // Derived Class Car
 class Car : public Vehicle {
     int seats;
@@ -91,12 +95,14 @@ int main() {
         cout << "Company: " << companyName << endl;
         cout << "Total Vehicles: " << Vehicle::count << "\n\n";
 
+        //Task 3
         // Polymorphism
         cout << "Displaying Vehicle Information:\n";
         for (int i = 0; i < 4; i++) {
             vehicles[i]->displayInfo();
         }
 
+        //Task 5
         // File handling
         ofstream outfile("vehicles.txt");
         for (int i = 0; i < 4; i++) {
